@@ -24,7 +24,7 @@ if (isNaN(altezzaUtente) || isNaN(etaUtente)) {
   messaggio = "Dati non validi";
 }
 else if (altezzaUtente >= altezzaMinima && etaUtente >= etaMinima) {
-  messaggio = "Puoi salire";
+  messaggio = "Puoi salire!";
 }
 
 
